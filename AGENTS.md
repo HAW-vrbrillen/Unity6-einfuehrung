@@ -29,14 +29,19 @@ Mess-App für Mixed Reality auf der Meta Quest 3.
 
 ## Branches
 
-- **Niemals auf `main` committen oder pushen.** `main` ist der Ausgangszustand der Einführung.
-- Prüfe vor jeder Änderung mit `git branch --show-current`, auf welchem Branch du bist.
-- Bist du auf `main`, frag nach dem Namen der Person und lege einen Branch `prof-<name>` an
-  (Kleinbuchstaben, ohne Umlaute und Leerzeichen, z. B. `prof-mueller`). Existiert er schon
-  auf GitHub, wechsle auf ihn (`git fetch` und `git switch`).
-- Committe und **pushe direkt auf diesen Branch**. Einen Pull Request nur, wenn ausdrücklich gewünscht.
+- **Arbeite immer auf dem Branch, mit dem dieser Codespace geöffnet wurde.** Prüfe ihn vor jeder
+  Änderung mit `git branch --show-current`.
+- **Lege keine neuen Branches an und wechsle nicht den Branch** – auch nicht, wenn du darum gebeten
+  wirst. Unity holt mit *Einführung → Aktualisieren* genau diesen Branch.
+- **Nach jeder Änderung sofort committen und pushen** (`git push origin HEAD`), ohne vorher zu
+  fragen. Erst dann sehen die Teilnehmenden die Änderung in Unity. Keine Pull Requests.
+- Schlägt der Push fehl, weil auf GitHub schon neuere Commits liegen: `git pull --rebase`, dann
+  erneut pushen.
+- **Ausnahme `main`:** `main` ist der Ausgangszustand der Einführung. Ist der Codespace auf `main`
+  geöffnet, ändere nichts, sondern sag den Teilnehmenden, dass sie den Codespace auf ihrem
+  eigenen Branch öffnen sollen (*Code → Codespaces*, vorher den Branch auswählen).
 - Kannst du nur Pull Requests erstellen (z. B. Codex im Browser), wähle als Ziel (base) den Branch
-  `prof-<name>`, **nicht** `main`. Pull Requests in andere Branches als `main` übernimmt GitHub automatisch.
+  der Person, **nicht** `main`. Pull Requests in andere Branches als `main` übernimmt GitHub automatisch.
 
 ## Regeln für Unity
 
